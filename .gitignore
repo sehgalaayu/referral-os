@@ -1,0 +1,28 @@
+# IDE files and folders
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Build output and temporary files
+/build/
+/dist/
+*.log
+*.tmp
+*.backup
+temp/
+
+# Environment variables
+.env
+.venv
+
+# Operating System files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Specific files to ignore in the root directory only
+/config.json
